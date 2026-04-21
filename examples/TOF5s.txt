@@ -1,0 +1,28 @@
+# Example: TOF5s Automaton
+
+Name:
+TOF5s
+
+Comment:
+Timer to off, simple version.
+
+Inputs:
+in
+
+Outputs:
+out
+
+Variables:
+int timeout = 5000;
+
+States:
+# First state listed is initial
+IDLE : { output("out", 0) }
+ACTIVE : { output("out", 1) }
+TIMING : { }
+
+Transitions:
+IDLE --> ACTIVE : in [ atoi(valueof("in")) == 1 ]
+ACTIVE --> TIMING : in [ atoi(valueof("in")) == 0 ]
+TIMING --> ACTIVE : in [ atoi(valueof("in")) == 1 ]
+TIMING --> IDLE : @ timeout

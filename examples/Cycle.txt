@@ -1,0 +1,19 @@
+Name:
+Cycle
+
+Comment:
+
+
+Inputs:
+
+Outputs:
+
+Variables:
+
+States:
+S0 : {  }
+S1 : {  }
+
+Transitions:
+S0 --> S1 : @ 3000
+S1 --> S0 : @ 3000

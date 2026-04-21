@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Main.qml</file>
+        <file>AutomatEditor.qml</file>
+        <file>MainMenu.qml</file>
+        <file>ExistingAutomatons.qml</file>
+        <file>CustomButton.qml</file>
+    </qresource>
+</RCC>
